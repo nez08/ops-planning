@@ -1,0 +1,1 @@
+alert("forecast.js loaded");

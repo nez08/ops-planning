@@ -1,0 +1,1 @@
+alert("manpower.js loaded");

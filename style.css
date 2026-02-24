@@ -1,0 +1,28 @@
+body { margin: 0; font-family: Arial, sans-serif; display: flex; }
+.sidebar { width: 230px; height: 100vh; background-color: #1e293b; color: white; position: fixed; }
+.sidebar h2 { text-align: center; padding: 20px 0; margin: 0; background-color: #0f172a; }
+.sidebar a { display: block; padding: 15px 20px; color: white; text-decoration: none; cursor: pointer; }
+.sidebar a:hover { background-color: #334155; }
+
+.backup-section {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  border-top: 1px solid #334155;
+  padding-top: 10px;
+}
+
+.main { margin-left: 230px; width: 100%; }
+.top-header { background-color: #f1f5f9; padding: 15px 30px; font-weight: bold; border-bottom: 1px solid #ccc; }
+.content { padding: 20px; }
+table { border-collapse: collapse; width: 100%; margin-top: 10px; table-layout: fixed; }
+th, td { border: 1px solid #ccc; padding: 6px; text-align: center; font-size: 12px; min-width: 90px; }
+th { background-color: #e2e8f0; position: sticky; top: 0; z-index: 2; }
+td[contenteditable="true"] { background-color: #fef9c3; outline: none; }
+.controls { margin-bottom: 10px; }
+.scroll { max-height: 70vh; overflow: auto; }
+.readonly { background:#f1f5f9; font-weight:bold; }
+button { margin-top: 10px; padding: 6px 12px; width: 100%; }
+
+/* ADD ONLY */
+.mp-scroll { overflow-x: auto; width: 100%; }
